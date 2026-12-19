@@ -54,4 +54,4 @@ Password: Student@123
 - Record login attempts in a log file.
 
 ## Author
-Janaki Ramana Battula
+Cybersecurity & Digital Forensics Student
